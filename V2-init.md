@@ -50,7 +50,10 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 在这里可以找到 搬瓦工 VPS 套餐大全 ，优惠码在这里： 搬瓦工 VPS 优惠码
 使用 root 用户输入下面命令安装或卸载
 
+
 bash <(curl -s -L https://git.io/v2ray.sh)
+
+
 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y
